@@ -14,7 +14,7 @@
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
 * When I'm on the `/login` page:
   * I would like to be able to enter my email and password on a clearly laid out form.
-  * I would like the website to log me in upon successful completion of the lob-up form.
+  * I would like the website to log me in upon successful completion of the log-in form.
 * When I enter invalid data on the log-up form:
   * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
     * So that I can try again without needing to refill forms I entered valid data into.
@@ -41,15 +41,14 @@
     * So that I can ask advice and receive feedback.
 
 ### View Questions
-* As a logged in out user, I want to be able to view a selection of the most recent Questions.
+* As a logged in user, I want to be able to view a selection of the most recent questions.
 * When I'm on the `/questions` page:
-  * I can view all Questions asked.
-  * (optional) I can view most recent 10 Questions asked, and click to see more.
+  * I can view all questions asked (or view most recent 10 questions asked, and click to see more).
     * So that I can read and interact with the questions and advice given.
-* As a logged in user, I want to be able to view a specific question and its associated answers and comments.
+* As a logged in user, I want to be able to view a specific question and its associated answers/comments.
 * When I'm on the `/questions/:id` page:
-  * I can view the content of the question, as well as the associated answers and comments.
-    * So that I can read and interact with the questions and advice given, and add my own answers and comments in the comments.
+  * I can view the content of the question, as well as the associated answers.
+    * So that I can read and interact with the questions and advice given, and add my own answers/comments in the comments.
 
 ### Update Questions
 * As a logged in user, I want to be able to edit my Question by clicking an Edit button associated with the Question.
