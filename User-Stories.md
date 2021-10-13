@@ -48,65 +48,46 @@
 ### Acceptance Criteria
 * Posting Questions
   * A link/button is displayed on the header for asking questions
-  *   
+  * There is a text box that the user can ask their question. 
+  * There is also a drop-down menu in which the user can specify the category of their question. 
+  * There is a submit button and a cancel button. 
 * Answering Questions
-* Commenting on Answers
+  * Under each question, there is a button that reads 'answer'. If you click that, you can answer that question. 
+* Commenting on Answers/Questions
+  * Under each question, there is a button that reads 'comment'. If you click that, you can comment on that question. 
+  * Under each answer, there is a button that reads 'comment'. If you click that, you can comment on that answer 
 
-## View (GET)
+## View (GET) 
 ### User Story
 * As a Logged-in User, I want to view posts so I can read and interact with the questions and advice given
 ### Acceptance Criteria
+  * On `/questions` (feed), I should be able to scroll through the most recent questions. 
+  * When I click on a specific question, it should redirect me to `/questions/:id` (a specific question) 
+  * Underneath the specific question, all the answers will be displayed. 
+  * There will also be a comments button underneath the question and each answer that if clicked on will display comments for each post.  
+  * We should be able to view the categories for questions on the sidebar. 
+  
 
 ## Update (PUT)
 ### User Story
 * As a Logged-in User, I want to be able to edit my posts so that I can fix any errors I made
 ### Acceptance Criteria
+  * As a user I will be able to click an edit button that is only authorized (visible) to me. I can change the contents of my post(question). 
 
 ## Delete (DELETE)
 ### User Story
 * As a Logged-in User, I want to be able to delete my posts so that when I realize I shouldn't have publicly said something, I can easily remove it
 ### Acceptance Criteria
+  *  As a user I will be able to click a delete button that is only authorized (visible) to me. I can delete the question as well as all the answers and comments attached to it. 
 
-
-
-## Questions
-### Create Questions
-* As a logged in user, I want to be able to post a new Question.
-* When I'm on the /new-question page:
-  * I can write and submit a new Question.
-    * So that I can ask advice and receive feedback.
-
-### View Questions
-* As a logged in user, I want to be able to view a selection of the most recent questions.
-* When I'm on the `/questions` page:
-  * I can view all questions asked (or view most recent 10 questions asked, and click to see more).
-    * So that I can read and interact with the questions and advice given.
-* As a logged in user, I want to be able to view a specific question and its associated answers/comments.
-* When I'm on the `/questions/:id` page:
-  * I can view the content of the question, as well as the associated answers.
-    * So that I can read and interact with the questions and advice given, and add my own answers/comments in the comments.
-
-### Update Questions
-* As a logged in user, I want to be able to edit my Question by clicking an Edit button associated with the Question.
-* When I'm on the `/questions` or `/questions/:id` pages:
-  * I can click "Edit" to make permanent changes to Questions I have posted.
-    * So that I can fix any errors I make in my Questions.
-
-### Delete Questions
-* As a logged in user, I want to be able to delete my Questions by clicking a Delete button associated with the Question.
-* When I'm on the `/questions` or `/questions/:id` pages:
-  * I can click "Delete" to permanently delete a Question I have posted.
-    * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
 ## Pages
-* Splash page: signup button and login button: `/` 
+* Splash page: signup button and login forum (`/`) 
 * Sign Up: `/signup`
-* Login: `/login`
+
 * Feed: `/questions`
 * Specific Question: `/questions/:id`
-* Answers to Question: `/questions/:id/answers`
-* Specific Answer: `/questions/:id/answers/:id`
-* Comments to Answer: `/questions/:id/answers/:id/comments`
+
 
 ## Notes: 
 * Questions > Answers, Answers > Comments 
@@ -114,4 +95,4 @@
 * Question at the top
 * Answers directly below specific question
 * Comments only displayed when Answer is clicked on --> displayed directly below specific answer
-
+* We're going to use DOM manipulation on editing and deleting any type of posts or comments... also whenever we want comment boxes to pop up. 
