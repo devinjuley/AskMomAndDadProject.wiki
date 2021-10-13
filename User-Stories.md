@@ -89,9 +89,11 @@
 
 
 ## Notes: 
-* Questions > Answers, Answers > Comments 
-* `/questions/:id/answers/:id/comments/:id`
+* Flow
+  * Questions > Answers
+  * Questions > Comments
+  * Answers > Comments 
 * Question at the top
 * Answers directly below specific question
-* Comments only displayed when Answer is clicked on --> displayed directly below specific answer
+* Comments only displayed when Comment button (displayed directly below specific Question or Answer) is clicked on 
 * We're going to use DOM manipulation on editing and deleting any type of posts or comments... also whenever we want comment boxes to pop up. 
