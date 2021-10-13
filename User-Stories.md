@@ -1,36 +1,72 @@
 # User Stories
 
-## Users
-### Sign Up
-* As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-* When I'm on the `/signup` page:
-  * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
-  * I would like the website to log me in upon successful completion of the sign-up form.
-* When I enter invalid data on the sign-up form: 
-  * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-    * So that I can try again without needing to refill forms I entered valid data into.
+**** Splash page: login form and include sign up button ****
 
-### Log in
-* As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-* When I'm on the `/login` page:
-  * I would like to be able to enter my email and password on a clearly laid out form.
-  * I would like the website to log me in upon successful completion of the log-in form.
-* When I enter invalid data on the log-up form:
-  * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-    * So that I can try again without needing to refill forms I entered valid data into.
+## Sign Up 
+### User Story
+* As a User, I want to create an account so I can use the website.
+### Acceptance Criteria
+* A link/button appears on the splash page for Sign Up
+* Clicking the Sign Up button redirects the User to a Sign Up form `/sign-up`
+* User will need to fill out form fields: name, valid email, create new password, and confirm password
+* After filling out form and clicking a Submit button, User account is created
+* User is redirected to `\questions` page
+* User's name is displayed at top of page to indicated User is logged in
 
-### Demo User
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages 
-  * to allow me to visit the site as a guest without signing up or logging in.
-* When I'm on either the `/signup` or `/login` pages:
-  * I can click on a Demo User button to log me in and allow me access as a normal user.
-    * So that I can test the site's features and functionality without needing to stop and enter credentials.
+## Login 
+### User Story
+* As a User, I want to login to my account so I can use the website.
+### Acceptance Criteria
+* When User visits the page, they are presented with the Splash page, which has the Login form 
+* User will need to fill out form fields: valid email and password
+* After filling out form and clicking a Submit button, User account is logged into
+* User is redirected to `\questions` page
+* User's name is displayed at top of page to indicated User is logged in
 
-### Log out
-* As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
-* While on any page of the site:
-  * I can log out of my account and be redirected to **splash page**.
-    * So that I can easily log out to keep my information secure.
+## Logout
+### User Story
+* As a User, I want to log out of my account when I am done using the website.
+### Acceptance Criteria
+* A link/button on header can be clicked to Logout of User's account
+* User is redirected to `\login\` splash page
+
+## Demo User
+### User Story
+* As a User, I want to bypass the sign up process and be able to use the website's full functionality.
+### Acceptance Criteria
+* A link/button on header can be clicked to Login as a Demo User
+* User is redirected to `\questions` page
+* The name "Demo User" is displayed at top of page to indicated Demo User is logged in
+
+
+
+------------------------------
+# Questions, Answers, & Comments
+## Create (POST)
+### User Story
+* As a Logged-in User, I want to create a post so I can ask advice and/or receive feedback
+### Acceptance Criteria
+* Posting Questions
+  * A link/button is displayed on the header for asking questions
+  *   
+* Answering Questions
+* Commenting on Answers
+
+## View (GET)
+### User Story
+* As a Logged-in User, I want to view posts so I can read and interact with the questions and advice given
+### Acceptance Criteria
+
+## Update (PUT)
+### User Story
+* As a Logged-in User, I want to be able to edit my posts so that I can fix any errors I made
+### Acceptance Criteria
+
+## Delete (DELETE)
+### User Story
+* As a Logged-in User, I want to be able to delete my posts so that when I realize I shouldn't have publicly said something, I can easily remove it
+### Acceptance Criteria
+
 
 
 ## Questions
