@@ -10,7 +10,7 @@
 * Clicking the Sign Up button redirects the User to a Sign Up form `/sign-up`
 * User will need to fill out form fields: name, valid email, create new password, and confirm password
 * After filling out form and clicking a Submit button, User account is created
-* User is redirected to `\questions` page
+* User is redirected to `/questions` page
 * User's name is displayed at top of page to indicated User is logged in
 
 ## Login 
