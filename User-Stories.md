@@ -84,7 +84,6 @@
 ## Pages
 * Splash page: signup button and login forum (`/`) 
 * Sign Up: `/signup`
-
 * Feed: `/questions`
 * Specific Question: `/questions/:id`
 
