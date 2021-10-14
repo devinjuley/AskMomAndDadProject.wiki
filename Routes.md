@@ -1,18 +1,15 @@
 # Front End Routes
-* `/` Home page
-* `/user/signup/` Signup page
-* `/user/login/` Login page
-* `/questions/` Feed page
-* `/questions/:id/` Specific questions
-* `/answers/:id/comments` Page with comments to answer
-* Get -`/questions/new` (page for creating question)
-* Get -`/answers/new` (page for creating answers)
-* Get -`/comments/new` (page for creating comments)
+* GET `/` Home page
+* GET & POST `/user/signup/` Signup page
+* GET & POST `/user/login/` Login page
+* GET `/questions/` Feed page
+* GET `/questions/:id/` Specific questions
+* GET `/answers/:id/comments` Page with comments to answer
+* GET & POST -`/questions/new` (page for creating question)
+* GET & POST -`/answers/new` (page for creating answers)
+* GET & POST -`/comments/new` (page for creating comments)
 # API Routes
-* DELETE  `/api/answers/:id`
-* DELETE  `/api/comments/:id`
-* DELETE  `/api/questions/:id`
-* PUT  `/api/answers/:id`
-* PUT  `/api/comments/:id`
-* PUT  `/api/questions/:id`
+* DELETE & PUT  `/api/questions/:id`
+* DELETE & PUT  `/api/answers/:id`
+* DELETE & PUT  `/api/comments/:id`
 
