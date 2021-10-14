@@ -84,8 +84,12 @@
 ## Pages
 * Splash page: signup button and login forum (`/`) 
 * Sign Up: `/signup`
-* Feed: `/questions`
+* Feed (Main Page): `/questions`
+* Display feed by Question Category: `/questions/category/:id`
 * Specific Question: `/questions/:id`
+* Specific Questions list of Answers: `/questions/:id/answers`
+* Specific Answer to a Question: `/questions/:id/answers/:id`
+* Specific Answers list of comments: `/questions/:id/answers/:id/comments`
 
 
 ## Notes: 
