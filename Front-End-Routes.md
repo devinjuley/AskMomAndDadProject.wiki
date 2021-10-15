@@ -1,16 +1,50 @@
-Home Page
-* GET `/` Splash page
-   * POST `/user/signup/` Signup page
-   * POST `/user/login/` Login page
+## `/` 
+### Splash Page
+This page displays a signup form and a login form
+* GET `/`
+* POST `/user/signup`
+* POST `/user/login`
 
-Viewing Questions 
-* GET `/questions/` Feed "home" page
-   * GET `/questions/:id/` a specific question with all answers
-   * GET `/answers/:id/comments` Page with comments to a specific answer
-* GET `/categories` Page with a list of categories
-   * GET `/categories/:id/questions` all questions from a specific category
+## `/questions` 
+### Feed
+This page displays all questions 
+* GET `/questions`
+* GET `/questions/:id` 
+* GET `/questions/new`
+* POST `/questions/new`
 
-New Question, Answers, & Comments Forms 
-* GET & POST `/questions/new` (page for creating question)
-* GET & POST `/answers/new` (page for creating answers)
-* GET & POST `/comments/new` (page for creating comments)
+## `/questions/:id` 
+### Specific Question
+This page displays a specific question with all answers related to it
+* GET `/questions/:id` 
+* GET `/answers/:id/comments` 
+* GET `/answers/new`
+* POST `/answers/new`
+
+## `/answers/:id/comments` 
+### Specific Answer
+This page displays a specific answer with all comments related to it
+* GET `/answers/:id/comments`
+* GET `/comments/new`
+* POST `/comments/new`
+
+## `/categories` 
+### List of Categories
+This page displays a list of all the categories that when clicked on will display all questions related to those categories
+* GET `/categories` 
+* GET `/categories/:id/questions` all questions from a specific category
+
+## `/questions/%word%` 
+### Search results
+This page displays a list of all questions that include the key words inputed into the search box
+* GET `/questions/%word%`
+* POST `/questions/%word%` 
+* GET `/questions/:id` 
+
+------------
+## Navigation Bar
+### features displayed on Navigation Bar
+* GET `/questions/%word%` Search 
+* GET `/` Logout Button
+* GET `/categories` Categories Button
+
