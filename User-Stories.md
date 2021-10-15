@@ -1,12 +1,12 @@
 # User Stories
 
-**** Splash page: signup & login form ****
+**** Splash page `/`: signup & login form ****
 
 ## Sign Up 
 ### User Story
 * As a User, I want to create an account so I can use the website.
 ### Acceptance Criteria
-* Sign Up form included on Splash page
+* Sign Up form included on Splash page `/`
 * User will need to fill out form fields: name, valid email, create new password, and confirm password
 * After filling out form and clicking a Submit button, User account is created
 * User is redirected to `/questions` page
@@ -16,7 +16,7 @@
 ### User Story
 * As a User, I want to login to my account so I can use the website.
 ### Acceptance Criteria
-* Login form included on Splash page
+* Login form included on Splash page `/`
 * User will need to fill out form fields: valid email and password
 * After filling out form and clicking a Submit button, User account is logged into
 * User is redirected to `\questions` page
@@ -27,7 +27,7 @@
 * As a User, I want to log out of my account when I am done using the website.
 ### Acceptance Criteria
 * A link/button on header can be clicked to Logout of User's account
-* User is redirected to Splash page
+* User is redirected to Splash page `/`
 
 ## Demo User
 ### User Story
@@ -81,14 +81,11 @@
 
 
 ## Pages
-* Splash page: signup button and login forum (`/`) 
-* Sign Up: `/signup`
+* Splash page: signup form and login forum (`/`) 
 * Feed (Main Page): `/questions`
 * Display feed by Question Category: `/questions/category/:id`
-* Specific Question: `/questions/:id`
-* Specific Questions list of Answers: `/questions/:id/answers`
-* Specific Answer to a Question: `/questions/:id/answers/:id`
-* Specific Answers list of comments: `/questions/:id/answers/:id/comments`
+* Specific Question with list of Answers: `/questions/:id`
+* Specific Answers list of comments: `/answers/:id/comments`
 
 
 ## Notes: 
@@ -98,5 +95,5 @@
   * Answers > Comments 
 * Question at the top
 * Answers directly below specific question
-* Comments only displayed when Comment button (displayed directly below specific Question or Answer) is clicked on 
+* Comments only displayed when Comment button (displayed directly below specific Answer) is clicked on 
 * We're going to use DOM manipulation on editing and deleting any type of posts or comments... also whenever we want comment boxes to pop up. 
