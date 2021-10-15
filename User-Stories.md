@@ -19,7 +19,7 @@
 * Login form included on Splash page `/`
 * User will need to fill out form fields: valid email and password
 * After filling out form and clicking a Submit button, User account is logged into
-* User is redirected to `\questions` page
+* User is redirected to `/questions` page
 * User's name is displayed at top of page to indicated User is logged in
 
 ## Logout
@@ -34,7 +34,7 @@
 * As a User, I want to bypass the sign up process and be able to use the website's full functionality.
 ### Acceptance Criteria
 * A link/button on header can be clicked to Login as a Demo User
-* User is redirected to `\questions` page
+* User is redirected to `/questions` page
 * The name "Demo User" is displayed at top of page to indicated Demo User is logged in
 
 
