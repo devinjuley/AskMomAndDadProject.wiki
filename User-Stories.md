@@ -1,13 +1,12 @@
 # User Stories
 
-**** Splash page: login form and include sign up button ****
+**** Splash page: signup & login form ****
 
 ## Sign Up 
 ### User Story
 * As a User, I want to create an account so I can use the website.
 ### Acceptance Criteria
-* A link/button appears on the splash page for Sign Up
-* Clicking the Sign Up button redirects the User to a Sign Up form `/sign-up`
+* Sign Up form included on Splash page
 * User will need to fill out form fields: name, valid email, create new password, and confirm password
 * After filling out form and clicking a Submit button, User account is created
 * User is redirected to `/questions` page
@@ -17,7 +16,7 @@
 ### User Story
 * As a User, I want to login to my account so I can use the website.
 ### Acceptance Criteria
-* When User visits the page, they are presented with the Splash page, which has the Login form 
+* Login form included on Splash page
 * User will need to fill out form fields: valid email and password
 * After filling out form and clicking a Submit button, User account is logged into
 * User is redirected to `\questions` page
@@ -28,7 +27,7 @@
 * As a User, I want to log out of my account when I am done using the website.
 ### Acceptance Criteria
 * A link/button on header can be clicked to Logout of User's account
-* User is redirected to `\login\` splash page
+* User is redirected to Splash page
 
 ## Demo User
 ### User Story
