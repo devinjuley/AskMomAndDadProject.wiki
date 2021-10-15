@@ -28,5 +28,31 @@ Here's a recommendation of how to break up each of the authentication User Stori
 * Style the HTML page with CSS files
 * Connect any CSS files created to the HTML page
 
-## 
+# Individual tasks
+## Navigation Bar
+* Buttons
+  * logout
+  * new question
+  * search
+  * categories
+* icons
+## Questions Feed `/questions`
+* Displaying all questions
+* Click on specific question 
+## Question & Answers to Question `/questions/:id`
+* Displaying question and all answers
+* Button: new answer
+* Click on specific answer
+## Comments to Answers `/answers/:id/comments`
+* Displaying answer and all comments
+* Button: new comment
+## New post form (new questions/answers/comments)
+* Displaying field forms 
+* (for Question only) add new category feature
+## Categories
+* Display different categories
+## Search functionality
+* ability to find in database questions related to search
+
+
  
