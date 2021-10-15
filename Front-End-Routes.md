@@ -1,10 +1,10 @@
 Home Page
-* GET `/` Home page
+* GET `/` Splash page
 * POST `/user/signup/` Signup page
 * POST `/user/login/` Login page
 
 Questions 
-* GET `/questions/` Feed page
+* GET `/questions/` Feed "home" page
 * GET `/questions/:id/` Specific questions
 * GET `/answers/:id/comments` Page with comments to answer
 
