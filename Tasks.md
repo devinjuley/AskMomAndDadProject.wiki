@@ -30,29 +30,31 @@ Here's a recommendation of how to break up each of the authentication User Stori
 
 # Individual tasks
 ## Navigation Bar
+* icons and headers
 * Buttons
-  * logout
-  * new question
-  * search
-  * categories
-* icons
+  * logout `/`
+  * new question `/questions/new`
+  * search `/questions/%word%`
+  * categories `/categories`
 ## Questions Feed `/questions`
 * Displaying all questions
-* Click on specific question 
+* Click on specific question `/questions/:id`
 ## Question & Answers to Question `/questions/:id`
 * Displaying question and all answers
-* Button: new answer
-* Click on specific answer
+* Button: new answer `/answers/new`
+* Click on specific answer `/answers/:id/comments` 
 ## Comments to Answers `/answers/:id/comments`
 * Displaying answer and all comments
-* Button: new comment
+* Button: new comment `/comments/new`
 ## New post form (new questions/answers/comments)
 * Displaying field forms 
 * (for Question only) add new category feature
-## Categories
+## Categories `/categories`
 * Display different categories
+* redirecting to `/categories/:id/questions`
 ## Search functionality
 * ability to find in database questions related to search
-
+## API DELETE & PUT functions
+* use DOM manipulate and event listeners to edit/delete dynamically on the page
 
  
