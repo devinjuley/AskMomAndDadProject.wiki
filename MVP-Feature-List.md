@@ -34,7 +34,7 @@ AskMomAndDad, a Quora clone, is a website for users and answer questions on gene
 * Logged in users can remove their own like from questions, answers, and comments.
 * Logged in users can see how many users have liked a questions, answers, and comments.
 
-# 9. Feed Order (optional)
+## 9. Feed Order (optional)
 * Order by recent post or popularity
 
 
