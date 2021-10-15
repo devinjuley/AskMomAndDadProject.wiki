@@ -60,30 +60,33 @@
 ### User Story
 * As a Logged-in User, I want to view posts so I can read and interact with the questions and advice given
 ### Acceptance Criteria
-  * On `/questions` (feed), I should be able to scroll through the most recent questions. 
-  * When I click on a specific question, it should redirect me to `/questions/:id` (a specific question) 
+* On `/questions` (feed), I should be able to scroll through the most recent questions. 
+* When I click on a specific question, it should redirect me to `/questions/:id` (a specific question) 
   * Underneath the specific question, all the answers will be displayed. 
-  * There will also be a comments button underneath the question and each answer that if clicked on will display comments for each post.  
-  * We should be able to view the categories for questions on the sidebar. 
+* Under each answer there will be a comments button I can click on that will redirect me to `/answers/:id/comments`
+  * Underneath the specific answer, all comments will be displayed.
+* On the header there will be a categories button I can click on that will redirect me to `/categories`
+  * When I click on a specific category, it will redirect me to `/categories/:id/questions`
+  * I can view all the questions related to that category
   
 
 ## Update (PUT)
 ### User Story
 * As a Logged-in User, I want to be able to edit my posts so that I can fix any errors I made
 ### Acceptance Criteria
-  * As a user I will be able to click an edit button that is only authorized (visible) to me. I can change the contents of my post(question). 
+* As a user I will be able to click an edit button that is only authorized (visible) to me, allowing me to change the contents of my post. 
 
 ## Delete (DELETE)
 ### User Story
 * As a Logged-in User, I want to be able to delete my posts so that when I realize I shouldn't have publicly said something, I can easily remove it
 ### Acceptance Criteria
-  *  As a user I will be able to click a delete button that is only authorized (visible) to me. I can delete the question as well as all the answers and comments attached to it. 
+* As a user I will be able to click a delete button that is only authorized (visible) to me, allowing me to delete my post. 
 
 
 ## Pages
 * Splash page: signup form and login forum (`/`) 
 * Feed (Main Page): `/questions`
-* Display feed by Question Category: `/questions/category/:id`
+* Display feed by Question Category: `/category/:id/questions`
 * Specific Question with list of Answers: `/questions/:id`
 * Specific Answers list of comments: `/answers/:id/comments`
 
