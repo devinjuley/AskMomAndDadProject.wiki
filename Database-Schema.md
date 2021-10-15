@@ -1,9 +1,54 @@
-Click the link to view the database schema.
+### Users Table
 
-https://imgur.com/mQCYirK
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| id | integer | not null, primary key |
+| username | string | not null |
+| email | string | not null, unique |
+| hashedPassword | string | not null |
+
+### Questions Table
+
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| id | integer | not null, primary key |
+| title | string | not null |
+| content | string | |
+| userId | integer | not null, foreign key |
+| categoryId | integer | not null, foreign key |
+
+`userId` references the `Users` table,
+`categoryId` references the `Categories` table
+
+### Answers Table
+
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| id | integer | not null, primary key |
+| content | string | not null |
+|questionId | integer | not null, foreign key|
+| userId | integer | not null, foreign key|
+
+`questionId` references the `Questions` Table,
+`userId` references the `Users` table
+
+### Comments Table
+
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| id | integer | not null, primary key |
+| content | string | not null |
+| answersId | integer | not null, foreign key |
+| userId | integer | not null, foreign key |
+
+`answersId` references the `Answers` table,
+`userId` references the `Users` table
+
+### Categories Table
+
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| id | integer | not null, primary key |
+| category | string | not null |
 
 
-|  | Description |
-| ----------- | ----------- |
-| Header | Title |
-| Paragraph | Text |
