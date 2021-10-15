@@ -32,10 +32,12 @@ Here's a recommendation of how to break up each of the authentication User Stori
 ## Navigation Bar
 * icons and headers
 * Buttons
-  * logout `/`
-  * new question `/questions/new`
-  * search `/questions/%word%`
+  * Home `/`
   * categories `/categories`
+  * Ask question `/questions/new`
+  * search `/questions/%word%`
+  * Display user name
+  * logout `/`
 ## Questions Feed `/questions`
 * Displaying all questions
 * Click on specific question `/questions/:id`
