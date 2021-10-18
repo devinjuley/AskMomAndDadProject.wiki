@@ -1,3 +1,8 @@
+# Changes
+* change hashedPassword string to string.binary
+* change content type from string to text
+* change answersId to answerId
+
 ### Users Table
 
 | column name | data type | details |
@@ -53,6 +58,4 @@ hashedPassword string.binary
 | category | string | not null |
 
 
-# Changes
-*** change content type from string to text
-*** change answersId to answerId
+
