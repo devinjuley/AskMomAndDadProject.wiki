@@ -39,10 +39,10 @@ hashedPassword string.binary
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
 | content | text| not null |
-| answersId | integer | not null, foreign key |
+| answerId | integer | not null, foreign key |
 | userId | integer | not null, foreign key |
 
-`answersId` references the `Answers` table,
+`answerId` references the `Answers` table,
 `userId` references the `Users` table
 
 ### Categories Table
@@ -53,3 +53,6 @@ hashedPassword string.binary
 | category | string | not null |
 
 
+# Changes
+*** change content type from string to text
+*** change answersId to answerId
