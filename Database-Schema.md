@@ -1,7 +1,7 @@
 # Changes
 * change hashedPassword string to string.binary
+* change users table username to unique
 * change string to string(50) or string(255) for stuff 
-
 * change content type from string to text
 * change answersId to answerId
 * change category to unique
@@ -12,7 +12,7 @@
 | column name | data type | details |
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
-| username | string | not null |
+| username | string | not null, unique |
 | email | string | not null, unique |
 | hashedPassword | string | not null|
 hashedPassword string.binary
