@@ -14,7 +14,7 @@ hashedPassword string.binary
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
 | title | string | not null |
-| content | string | |
+| content | text| |
 | userId | integer | not null, foreign key |
 | categoryId | integer | not null, foreign key |
 
@@ -26,7 +26,7 @@ hashedPassword string.binary
 | column name | data type | details |
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
-| content | string | not null |
+| content | text| not null |
 |questionId | integer | not null, foreign key|
 | userId | integer | not null, foreign key|
 
@@ -38,7 +38,7 @@ hashedPassword string.binary
 | column name | data type | details |
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
-| content | string | not null |
+| content | text| not null |
 | answersId | integer | not null, foreign key |
 | userId | integer | not null, foreign key |
 
