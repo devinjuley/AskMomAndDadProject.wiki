@@ -4,7 +4,7 @@
 * change answersId to answerId
 ----------------------------------------------------------
 
-### Users Table
+## Users Table
 
 | column name | data type | details |
 | ----------- | --------- | ------- |
@@ -14,7 +14,7 @@
 | hashedPassword | string | not null|
 hashedPassword string.binary
 
-### Questions Table
+## Questions Table
 
 | column name | data type | details |
 | ----------- | --------- | ------- |
@@ -27,7 +27,7 @@ hashedPassword string.binary
 `userId` references the `Users` table,
 `categoryId` references the `Categories` table
 
-### Answers Table
+## Answers Table
 
 | column name | data type | details |
 | ----------- | --------- | ------- |
@@ -39,7 +39,7 @@ hashedPassword string.binary
 `questionId` references the `Questions` Table,
 `userId` references the `Users` table
 
-### Comments Table
+## Comments Table
 
 | column name | data type | details |
 | ----------- | --------- | ------- |
@@ -51,7 +51,7 @@ hashedPassword string.binary
 `answerId` references the `Answers` table,
 `userId` references the `Users` table
 
-### Categories Table
+## Categories Table
 
 | column name | data type | details |
 | ----------- | --------- | ------- |
