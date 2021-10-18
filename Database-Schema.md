@@ -2,6 +2,7 @@
 * change hashedPassword string to string.binary
 * change content type from string to text
 * change answersId to answerId
+----------------------------------------------------------
 
 ### Users Table
 
