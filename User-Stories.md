@@ -1,17 +1,6 @@
 # User Stories
 
 **** Splash page `/`: signup & login form ****
-
-## Sign Up 
-### User Story
-* As a User, I want to create an account so I can use the website.
-### Acceptance Criteria
-* Sign Up form included on Splash page `/`
-* User will need to fill out form fields: name, valid email, create new password, and confirm password
-* After filling out form and clicking a Submit button, User account is created
-* User is redirected to `/questions` page
-* User's name is displayed at top of page to indicated User is logged in
-
 ## Login 
 ### User Story
 * As a User, I want to login to my account so I can use the website.
@@ -21,6 +10,17 @@
 * After filling out form and clicking a Submit button, User account is logged into
 * User is redirected to `/questions` page
 * User's name is displayed at top of page to indicated User is logged in
+
+## Sign Up 
+### User Story
+* As a User, I want to create an account so I can use the website.
+### Acceptance Criteria
+* Sign Up form can be accessed via Splash page `/` and redirected too Signup page `/users/signup`
+* User will need to fill out form fields: name, valid email, create new password, and confirm password
+* After filling out form and clicking a Submit button, User account is created
+* User is redirected to `/questions` page
+* User's name is displayed at top of page to indicated User is logged in
+
 
 ## Logout
 ### User Story
