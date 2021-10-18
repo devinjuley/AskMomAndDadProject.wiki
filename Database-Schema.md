@@ -1,5 +1,6 @@
 # Changes
 * change hashedPassword string to string.binary
+* change string to string(50) for username and string(255) for email
 * change content type from string to text
 * change answersId to answerId
 ----------------------------------------------------------
