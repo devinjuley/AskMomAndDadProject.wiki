@@ -5,7 +5,8 @@
 | id | integer | not null, primary key |
 | username | string | not null |
 | email | string | not null, unique |
-| hashedPassword | string | not null, binary |
+| hashedPassword | string | not null|
+hashedPassword string.binary
 
 ### Questions Table
 
