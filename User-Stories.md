@@ -1,6 +1,5 @@
 # User Stories
 
-**** Splash page `/`: signup & login form ****
 ## Login 
 ### User Story
 * As a User, I want to login to my account so I can use the website.
