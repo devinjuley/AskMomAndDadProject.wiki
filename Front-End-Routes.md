@@ -5,7 +5,7 @@ This page displays a login form with the ability to redirect to a signup form
 * GET `/users/signup`
 * POST `/users/login`
 
-## `/` 
+## `/users/signup` 
 ### Signup Page
 This page displays a signup form with the ability to redirect to a login form
 * GET `/users/signup`
