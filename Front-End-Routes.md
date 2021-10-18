@@ -1,9 +1,16 @@
 ## `/` 
-### Splash Page
-This page displays a signup form and a login form
+### Splash Page (Login)
+This page displays a login form with the ability to redirect to a signup form
+* GET `/`
+* GET `/users/signup`
+* POST `/users/login`
+
+## `/` 
+### Signup Page
+This page displays a signup form with the ability to redirect to a login form
+* GET `/users/signup`
 * GET `/`
 * POST `/user/signup`
-* POST `/user/login`
 
 ## `/questions` 
 ### Feed
