@@ -1,5 +1,5 @@
 ## Summary
-ASKMOM&DAD is a social media website where users can ask questions on specific categories and get answers from other users. This website was inspired by the website Quora.
+ASKMOM&DAD is a social media website, inspired by the website Quora, where users can ask questions on specific topics and get answers from other users, as well as comment on answers that were given.
 
 
 ## Overall Structure
