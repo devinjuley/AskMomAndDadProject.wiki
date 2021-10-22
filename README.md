@@ -32,10 +32,9 @@ When user signs up to the website, their confirmed password is translated into a
 ### Question Feed
 When user signs up or logs in, they are re-directed to this page which displays a list of questions posted by authorized users. The user is able to click on the ASKMOM&DAD logo in the navigation bar to get re-directed to this page at any time. The User is also able to use the search functionality in the navigation bar and filter the question feed to show only questions that include the keyword being searched. 
 
-### Question Page
+### Question Page & Answer Page
 When user clicks on a question in their question feed page, they are re-directed to a Question page with that specific question and all answers relating to that question. Clicking the "Answer" button allows the user to add a new answer to that question.
 
-### Answer Page
 When user clicks on the comments icon in an answer post on the Question page, they are re-directed to an Answer page with that specific answer and all comments relating to that question. Clicking the "Comment" button allows the user to add a new comment to that answer.
 
 ### New Question
