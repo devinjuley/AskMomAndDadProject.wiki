@@ -36,7 +36,7 @@ When user signs up or logs in, they are re-directed to this page which displays 
 When user clicks on a question in their question feed page, they are re-directed to a page with that question and all answers relating to that question.
 Clicking the "Answer" button allows the user to add a new answer to that question.
 
-### Single Answer with all of its Comments
+**Single Answer with all of its Comments**
 When user clicks on an answer on the Single Question page, they are re-directed to a page with that answer and all comments relating to that question.
 Clicking the "Comment" button allows the user to add a new comment to that answer.
 
