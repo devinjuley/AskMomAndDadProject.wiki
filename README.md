@@ -26,7 +26,7 @@ The app used Pug to design front-end.
 * sequelize for database management
 
 ## ASKMOM&DAD Pages
-### User Login & Signup
+### User Authentication
 When user signs up to the website, their confirmed password is translated into a hashed string using bcrypt and stored in the database. When user logs in, their password is rehashed and compared to the same stored value in the database to verify credentials. Authorization restrictions are applied to all paths to limit visibility of pages to logged-in users only. 
 
 ### Question Feed
