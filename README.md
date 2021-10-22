@@ -16,7 +16,7 @@ ASKMOM&DAD is a social media website where users can ask questions on specific c
   * Edit any of their own posts
   * Delete any of their own posts
 ### Back-end
-The app was built in express using a sequelize database. The requests use AJAX and form requests. 
+The app was built in express using a sequelize database. The delete function on questions, answers, and comments is an AJAX request that updates dynamically on the page. The rest of the posts requests are form request that re-direct to another page.  
 ### Front-end
 The app used Pug to design front-end.
 ### Libraries used
