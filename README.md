@@ -9,9 +9,10 @@ ASKMOM&DAD is a social media website where users can ask questions on specific c
   * Login as a demo user
   * View question feed 
   * Search questions by keyword
-  * Create question posts
-  * Create answers to other questions
-  * Comment on answers 
+  * Create questions
+  * Add a category to a question
+  * Create answers to questions
+  * Create comments to answers 
   * Edit any of their own posts
   * Delete any of their own posts
 ### Back-end
