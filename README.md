@@ -1,0 +1,41 @@
+## Summary
+* ASKMOM&DAD is a social media website where users can ask questions on specific categories and get answers from other users. This website was inspired by the website Quora.
+* Here is a list of what users can do:
+  * Create an account
+  * Login and logout
+  * Login as a demo user
+  * View question feed 
+  * Search questions by keyword
+  * Create question posts
+  * Create answers to other questions
+  * Comment on answers 
+  * Edit any of their own posts
+  * Delete any of their own posts
+  
+
+## Overall Structure
+### Back-end
+The app was built in express using a sequelize database. The requests use AJAX and form requests. 
+### Front-end
+The app used Pug to design front-end.
+### Libraries used
+* bcryptjs for authorization 
+* express-session for session authentication
+* express-validator
+* pugjs for front-end development
+* sequelize for database management
+
+## ASKMOM&DAD Pages
+### User Login & Signup
+When user signs up to the website, their confirmed password is translated into a hashed string using bcrypt and stored in the database. When user logs in, their password is rehashed and compared to the same stored value in the database to verify credentials. Authorization restrictions are applied to all paths to limit visibility of pages to logged-in users only. 
+
+### Question Feed
+When user signs up or logs in, they are re-directed to this page which displays a list of questions posted by authorized users. The user is able to click on the ASKMOM&DAD logo in the navigation bar to get re-directed to this page at any time. The User is also able to use the search functionality in the navigation bar and filter the question feed to show only questions that include the keyword being searched. 
+
+### Single Question with all of its Answers
+### Single Answer with all of its Comments
+
+### New Question/Answer/Comment
+When user clicks on the navigation bar "Add Question", they are re-directed to a form page that allows the user to ask a question, include content for that question, and choose a category for that question. Similar functionality is seen for adding an answer to a question, as well as adding a comment to an answer.
+
+### Edit Question/Answer/Comment
