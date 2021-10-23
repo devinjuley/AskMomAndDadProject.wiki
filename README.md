@@ -56,3 +56,9 @@ When the user clicks on the navigation bar "Add Question", they are re-directed 
 The user will only be able to edit their own posts. When the user clicks on the "edit" button for any of their posts, they are re-directed to a form page that allows the user edit any of their content for their post.
 
 ![alt](https://i.imgur.com/HOHxdhB.png)
+
+### Delete Question/Answer/Comment
+The user will only be able to delete their own posts.  When a user clicks "delete" the question, answer, or comment will be removed from the stream of posts.
+
+![alt](https://i.imgur.com/KO5MVV1.png)
+
