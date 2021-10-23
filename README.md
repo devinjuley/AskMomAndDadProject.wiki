@@ -54,3 +54,5 @@ When the user clicks on the navigation bar "Add Question", they are re-directed 
 
 ### Edit Question/Answer/Comment
 The user will only be able to edit their own posts. When the user clicks on the "edit" button for any of their posts, they are re-directed to a form page that allows the user edit any of their content for their post.
+
+![alt](https://i.imgur.com/HOHxdhB.png)
