@@ -50,5 +50,7 @@ When the user clicks on the comments icon in an answer post on the Question page
 ### New Question
 When the user clicks on the navigation bar "Add Question", they are re-directed to a form page that allows the user to ask a question, include content for that question, and choose a category for that question. 
 
+![alt}(https://i.imgur.com/Ofz6Ec5.png)
+
 ### Edit Question/Answer/Comment
 The user will only be able to edit their own posts. When the user clicks on the "edit" button for any of their posts, they are re-directed to a form page that allows the user edit any of their content for their post.
