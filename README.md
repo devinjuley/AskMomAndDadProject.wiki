@@ -31,8 +31,7 @@ The app used Pug to design front-end.
 ### User Authentication
 When the user signs up to the website, their confirmed password is translated into a hashed string using bcrypt and stored in the database. When the user logs in, their password is rehashed and compared to the same stored value in the database to verify credentials. Authorization restrictions are applied to all paths to limit visibility of pages to logged-in users only.
 
-![alt]
-(https://imgur.com/ceDHQAO)
+!https://imgur.com/ceDHQAO
 
 ### Question Feed
 When the user signs up or logs in, they are re-directed to this page which displays a list of questions posted by authorized users. The user is able to click on the ASKMOM&DAD logo in the navigation bar to get re-directed to this page at any time. The User is also able to use the search functionality in the navigation bar and filter the question feed to show only questions that include the keyword being searched. 
