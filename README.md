@@ -43,6 +43,8 @@ When the user signs up or logs in, they are re-directed to this page which displ
 ### Question Page & Answer Page
 When the user clicks on a question in their question feed page, they are re-directed to a Question page with that specific question and all answers relating to that question. Clicking the "Answer" button allows the user to add a new answer to that question.
 
+![alt](https://i.imgur.com/WekYRp3.png)
+
 When the user clicks on the comments icon in an answer post on the Question page, they are re-directed to an Answer page with that specific answer and all comments relating to that question. Clicking the "Comment" button allows the user to add a new comment to that answer.
 
 ### New Question
